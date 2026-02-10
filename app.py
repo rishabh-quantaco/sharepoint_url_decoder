@@ -36,8 +36,8 @@ st.write("Paste one SharePoint URL per line and get the decoded path.")
 
 example_urls = "\n".join(
     [
-        "https://quantaco.sharepoint.com/sites/Quantaco/QPS%20%20Client%20files/Current%20Clients/1%20-%20Quantaco%20Clients/Bracken%20Ridge%20Tavern",
-        "https://quantaco.sharepoint.com/sites/Quantaco/QPS%20%20Client%20files/Current%20Clients/1%20-%20Quantaco%20Clients/Chic%20Cattle%20Club%20Pty%20Ltd",
+        "https://contoso.sharepoint.com/sites/marketing/Shared%20Documents/General/Project%20Plan.docx",
+        "https://contoso.sharepoint.com/sites/marketing/Shared%20Documents/General/Project%20Plan.docx?id=%2Fsites%2Fmarketing%2FShared%20Documents%2FGeneral%2FProject%20Plan.docx&parent=%2Fsites%2Fmarketing%2FShared%20Documents%2FGeneral",
     ]
 )
 
